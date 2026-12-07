@@ -1,4 +1,4 @@
-site_name: Metagenomic Data Analysis of Microbial Communities (MGMC01)
+site_name: Metagenomic Data Analysis of Microbial Communities
 nav:
     - Home: index.md
     - Precourse preparations: precourse.md
@@ -52,8 +52,8 @@ copyright: >
   <a href="#__consent">Change cookie settings</a>
 
 # Repository (update once the repository is created)
-repo_name: jeffe107/metagenomics-training
-repo_url: https://github.com/jeffe107/metagenomics-training
+repo_name: sib-swiss/metagenomics-training
+repo_url: https://github.com/sib-swiss/metagenomics-training
 
 markdown_extensions:
   - abbr
