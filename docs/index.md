@@ -45,11 +45,9 @@ To reach the general learning outcomes above, we have set a number of smaller le
 ## Course format
 
 * **Interactive learning format.** Each day features a well-balanced combination of lectures and hands-on practical exercises, with dedicated time for discussing participants' own data, time permitting.
-* **Global accessibility.** All live sessions are recorded and made available on the same day, ensuring accessibility for participants across different time zones.
 * **Collaborative discussions.** Open discussion sessions provide an opportunity for participants to explore specific research questions and engage with instructors and peers.
 * **Comprehensive course materials.** All code, datasets, and presentation slides used during the course will be shared with participants by the instructor.
 * **Personalized data engagement.** Participants are encouraged to bring their own data for discussion and practical application during the course.
-* **Post-course support.** Participants will receive continued support via email for 30 days following the course, along with on-demand access to session recordings for the same period.
 
 ## Is this course right for you?
 
@@ -72,13 +70,9 @@ See [Precourse preparations](precourse.md) for the full setup instructions.
 ## Material
 
 * This website
-* Repository with files
-* A workspace on GitHub Codespaces
-* Repositories in Zenodo with the required data
-
-## Acknowledgements
-
-The material for this course is assembled from the SIB course [Introduction to Metagenomics Data Analysis of Microbial Communities](https://www.sib.swiss/training/course/20260504_MEMIC). A big portion of such course was developed by Dr. [Laurent Falquet](https://www.unifr.ch/bio/en/groups/falquet/), to whom we express our deepest gratitude.
+* [Repository with files](https://github.com/sib-swiss/metagenomics-training)
+* [A workspace on GitHub Codespaces](https://codespaces.new/sib-swiss/metagenomics-training?quickstart=1)
+* [Repositories in Zenodo with the required data](https://zenodo.org/records/23603524)
 
 ### Exercises
 
