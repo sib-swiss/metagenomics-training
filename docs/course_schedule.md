@@ -1,8 +1,8 @@
 # Course schedule
 
-**MGMC01 – Metagenomic Data Analysis of Microbial Communities**
+**Metagenomic Data Analysis of Microbial Communities**
 
-The course runs for **5 days** (Monday 26<sup>th</sup> to Friday 30<sup>th</sup> October 2026), with classes from **14:00 to 19:30** (UK local time, GMT) each day. Every day is composed of two 2.5-hour sessions separated by a 30-minute break. Each session combines lecture and hands-on exercises, with dedicated time for discussing participants' own data, time permitting. All live sessions are recorded and made available the same day.
+The course runs for **5 days** (Monday 26<sup>th</sup> to Friday 30<sup>th</sup> October 2026), with classes from **14:00 to 19:30** (UK local time, GMT) each day. Every day is composed of two 2.5-hour sessions separated by a 30-minute break. Each session combines lecture and hands-on exercises, with dedicated time for discussing participants' own data, time permitting.
 
 ## Overview
 

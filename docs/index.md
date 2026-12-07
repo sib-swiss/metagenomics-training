@@ -1,10 +1,10 @@
-# Metagenomic Data Analysis of Microbial Communities (MGMC01)
+# Metagenomic Data Analysis of Microbial Communities
 
 ## Course overview
 
 ??? tip "Course flyer"
     <div markdown class="profile">
-    ![profile](assets/images/flyer_course.png)
+    ![profile](assets/images/Course_SIB.png)
     </div>
 
 This course covers the metagenomics data analysis workflow from data generation to downstream analysis. Participants explore the tools to manage, share, analyze and interpret metagenomics data. The content includes issues of data quality control and how to process the data until publication.
@@ -17,7 +17,6 @@ Both targeted marker-gene (e.g., 16S) and whole-genome shotgun (WGS) approaches 
 * **Dates:** 26–30 October 2026.
 * **Format:** Online live format.
 * **Time zone:** UK (GMT) local time.
-* **Recordings:** All sessions will be recorded and made available to ensure accessibility for attendees across different time zones.
 
 See the [course schedule](course_schedule.md) for the detailed programme.
 
