@@ -66,7 +66,6 @@ Sequencing technologies have evolved to provide us with different types of reads
 
 **Objective:** Design a metagenomics study to answer a scientific question, considering sampling strategy, experimental design, sequencing technology, and potential limitations.
 
-
 !!! tip "Activity"
     Read your assigned scenario, use the provided questions to guide you through your mission and search for relevant literature for your scenario. Prepare a 5-min presentation describing what you found in terms of the problem, the proposed experiments and methodology and the expected outcomes.
 
@@ -155,7 +154,7 @@ You will use the Codespaces environment in GitHub Education, download a sample d
 
 If not done already, login to your GitHub account and create the Codespaces training environment <span style="color:red">opening this link in a new tab:</span>
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/jeffe107/metagenomics-training?quickstart=1)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/sib-swiss/metagenomics-training?quickstart=1)
 
 #### 1. Install FastQC in the codespace and copy the dataset to your working directory
 
