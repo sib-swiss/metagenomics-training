@@ -9,7 +9,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24921607.svg)](https://doi.org/10.5281/zenodo.24921607)
 [![Static Badge](https://custom-icon-badges.demolab.com/badge/Recordings-PR%20Stats-%23007c9f?style=plastic&logo=pr-stats&labelColor=%23D3D3D3)](https://prstats.org/course/metagenomic-data-analysis-of-microbial-communities-mgmcpr/)
 
-- Website: [https://jeffe107.github.io/metagenomics-training/](https://sib-swiss.github.io/metagenomics-training/)
+- Website: [https://sib-swiss.github.io/metagenomics-training/](https://sib-swiss.github.io/metagenomics-training/)
 - Recordings: [https://prstats.org/course/metagenomic-data-analysis-of-microbial-communities-mgmcpr/](https://prstats.org/course/metagenomic-data-analysis-of-microbial-communities-mgmcpr/)
 
 ## Authors
