@@ -18,6 +18,12 @@
 * **Session 1:** [:fontawesome-solid-file-pdf: Session 1 slides](../assets/pdf/Intro%20MDA-Day3-Part1.pdf){: .md-button }
 * **Session 2:** [:fontawesome-solid-file-pdf: Session 2 slides](../assets/pdf/Intro%20MDA-Day3-Part2.pdf){: .md-button }
 
+## Recordings
+
+**Please click on the badge:**
+
+[![Static Badge](https://custom-icon-badges.demolab.com/badge/Recordings-PR%20Stats-%23007c9f?style=plastic&logo=pr-stats&labelColor=%23D3D3D3)](https://prstats.org/course/metagenomic-data-analysis-of-microbial-communities-mgmcpr/)
+
 ## Whole genome sequencing and taxonomic classification
 
 ### Principles of shotgun metagenomic sequencing

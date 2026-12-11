@@ -18,6 +18,12 @@
 * **Session 1:** [:fontawesome-solid-file-pdf: Session 1 slides](../assets/pdf/Intro%20MDA-Day4-Part1.pdf){: .md-button }
 * **Session 2:** [:fontawesome-solid-file-pdf: Session 2 slides](../assets/pdf/Intro%20MDA-Day4-Part2.pdf){: .md-button }
 
+## Recordings
+
+**Please click on the badge:**
+
+[![Static Badge](https://custom-icon-badges.demolab.com/badge/Recordings-PR%20Stats-%23007c9f?style=plastic&logo=pr-stats&labelColor=%23D3D3D3)](https://prstats.org/course/metagenomic-data-analysis-of-microbial-communities-mgmcpr/)
+
 ## Principles of _de novo_ assembly
 
 Assembly reconstructs the original genomes from millions of short (or long) reads, without a reference. In its simplest form the problem is solved by finding overlaps between reads and laying them out into longer contiguous sequences (**contigs**), a paradigm known as **overlap–layout–consensus (OLC)**.

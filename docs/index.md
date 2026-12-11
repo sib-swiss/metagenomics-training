@@ -11,6 +11,12 @@ This course covers the metagenomics data analysis workflow from data generation 
 
 Both targeted marker-gene (e.g., 16S) and whole-genome shotgun (WGS) approaches are covered. Discussions also explore considerations when selecting the sequencing options (long or short reads), exploring targeted data to OTUs or ASVs, assembling and binning metagenomics data, available tools, and the downstream analyses that can be carried out.
 
+## Recordings
+
+**Please click on the badge:**
+
+[![Static Badge](https://custom-icon-badges.demolab.com/badge/Recordings-PR%20Stats-%23007c9f?style=plastic&logo=pr-stats&labelColor=%23D3D3D3)](https://prstats.org/course/metagenomic-data-analysis-of-microbial-communities-mgmcpr/)
+
 ## Course at a glance
 
 * **Duration:** 5 days, two 2.5-hour sessions per day.

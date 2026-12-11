@@ -14,6 +14,12 @@ The course runs for **5 days** (Monday 26<sup>th</sup> to Friday 30<sup>th</sup>
 | 4   | Thu 29 Oct | 7–8      | [Pipeline selection, MAG quality assessment and annotation](course_material/day4_mag_annotation.md) |
 | 5   | Fri 30 Oct | 9–10     | [FAIR principles, good practices & Project](course_material/day5_fair_project.md) |
 
+## Recordings
+
+**Please click on the badge:**
+
+[![Static Badge](https://custom-icon-badges.demolab.com/badge/Recordings-PR%20Stats-%23007c9f?style=plastic&logo=pr-stats&labelColor=%23D3D3D3)](https://prstats.org/course/metagenomic-data-analysis-of-microbial-communities-mgmcpr/)
+
 ## Day 1 – Monday 26<sup>th</sup> (14:00–19:30)
 
 !!! note "Time zone"
